@@ -22,7 +22,13 @@ To create the 1st level of categories, you only need to **make sure that the par
 **Creating sub-categories:**    
 
 To create sub categories, you need to point to the parent_ID that you want the subcategory to be under to.     
-For example: In the included _node_struct.csv_ , The "Online" Category is under "Multiplayer". The "Multiplayer" Category has ID: 2, we then put "2" in parent_ID for "Online" category.
+For example: In the included _node_struct.csv_ , The "Online" Category is under "Multiplayer". The "Multiplayer" Category has ID: 2, we then put "2" in parent_ID for "Online" category.    
+
+**Formatting Category names with new lines**:     
+
+The program automatically creates a new line for each category name that have space.     
+For example: the category called "Music and Rhythm", the orange node for it will have 2 lines on it. 1st line would be "Music and" and the 2nd line is "Rhythm". The program replaced the space between "and" and "Rhythm" with a new line but NOT with "Music" and "and".     
+In-between the word "Music" and "and" is a unicode character 255. This is used if you want 2 or more words to be in 1 line. You can create Unicode #255 by inputting ALT+255 (hold alt then key in 255 in the numpad then release alt).
 
 # gamedb.csv    
 
